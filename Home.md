@@ -1,1 +1,1 @@
-Welcome to the magnuassembly wiki!
+Welcome to the Magnuassembly wiki!
